@@ -1,0 +1,47 @@
+# BetterHomes configuration.
+# All messages are in messages.yml (MiniMessage format, no legacy &/§ codes).
+
+database:
+  # "sqlite" or "mysql"
+  type: "sqlite"
+  # MySQL options (only used when type is "mysql")
+  host: "localhost"
+  port: 3306
+  name: "minecraft"
+  username: "root"
+  password: "changeme"
+
+settings:
+  # Max homes a player can own. 0 = unlimited.
+  max-homes-per-player: 10
+  # Default home name used by the "create home" button.
+  default-home-name: "home"
+  # Seconds to wait between right-clicking a home and teleporting
+  # (0 = teleport instantly).
+  teleport-cooldown-seconds: 3
+
+gui:
+  # Title of the main /home menu (MiniMessage).
+  title: "<shadow:black><bold><gradient:#87cefa:#38b6ff>Homes</gradient></bold>"
+  # Title of the homes list menu (MiniMessage).
+  list-title: "<shadow:black><bold><gradient:#87cefa:#38b6ff>Your homes</gradient></bold>"
+  create-item:
+    # Material for the "create a new home" item.
+    material: "LIME_DYE"
+    # Name (MiniMessage).
+    name: "<green>Create a new home"
+  list-item:
+    # Material for the "homes list" item.
+    material: "CHEST"
+    # Name (MiniMessage).
+    name: "<yellow>Home list"
+  home-item:
+    # Material used for each home entry (a bed).
+    material: "RED_BED"
+    # Name (MiniMessage). {name} is replaced with the home name.
+    name: "<yellow>{name}"
+  back-item:
+    # Material for the "back" button in the homes list.
+    material: "ARROW"
+    # Name (MiniMessage).
+    name: "<gray>Back"

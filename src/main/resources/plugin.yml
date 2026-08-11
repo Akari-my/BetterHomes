@@ -1,0 +1,10 @@
+name: BetterHomes
+version: '1.0.0'
+main: org.cloudstudios.homes.BetterHomes
+api-version: '1.21'
+load: POSTWORLD
+
+permissions:
+  betterhomes.reload:
+    description: Allows reloading the BetterHomes configuration with /home reload
+    default: op

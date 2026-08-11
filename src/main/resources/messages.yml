@@ -1,0 +1,36 @@
+# BetterHomes messages. MiniMessage format only (no legacy &/§ codes).
+# The prefix below is added automatically to every message — do NOT put
+# {prefix} inside the message templates.
+
+prefix: "<shadow:black><bold><gradient:#87cefa:#38b6ff>BetterHomes</gradient></bold> <dark_gray>»"
+
+messages:
+  home-set: "<green>Home <yellow>{name} <green>set at your current location."
+  home-updated: "<green>Home <yellow>{name} <green>moved to your current location."
+  home-deleted: "<green>Home <yellow>{name} <green>deleted."
+  home-teleported: "<green>Teleported to home <yellow>{name}<green>."
+  teleport-scheduled: "<yellow>Teleporting to <white>{name} <yellow>in <white>{seconds}s<yellow>..."
+  teleport-title: "<yellow>Teleporting in <white>{seconds}"
+  teleport-subtitle: "<gray>to {name}"
+  teleport-pending: "<red>A teleport is already in progress, wait a moment."
+  no-home: "<red>You don't have a home named <yellow>{name}<red>."
+  max-homes-reached: "<red>You already reached the limit of <yellow>{max} <red>homes."
+  world-missing: "<red>The world of home <yellow>{name} <red>no longer exists."
+  invalid-name: "<red>Invalid home name. Use letters, numbers, spaces, dashes and underscores (max 24 chars)."
+  name-input-prompt: "<yellow>Type the home name in chat, or <white>cancel <yellow>to abort."
+  name-input-pending: "<red>You already have a name input in progress: type it in chat."
+  name-input-timeout: "<red>Time out, home creation cancelled."
+  input-cancelled: "<gray>Home creation cancelled."
+  config-reloaded: "<green>Configuration reloaded."
+  gui-create-lore:
+    - "<gray>Click to create a new home"
+    - "<gray>then type its name in chat"
+  gui-list-lore:
+    - "<gray>Click to open"
+    - "<gray>your homes list"
+  gui-home-lore:
+    - "<green>Right click <gray>to teleport"
+    - "<red>Left click <gray>to delete"
+    - "<gray>World: <white>{world} <gray>| <white>{x}, {y}, {z}"
+  gui-back-lore:
+    - "<gray>Back to the main menu"
